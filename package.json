@@ -1,0 +1,19 @@
+{
+  "name": "com.cupkekgames.vfx.potatoon",
+  "displayName": "CupkekGames VFX PotaToon",
+  "version": "0.1.0",
+  "author": {
+    "name": "CupkekGames",
+    "url": "https://www.docs.cupkek.games"
+  },
+  "unity": "6000.0",
+  "documentationUrl": "https://docs.cupkek.games/",
+  "description": "PotaToon shader-backend bridge for com.cupkekgames.vfx. Implements the VFX abstractions over PotaToon shader properties.",
+  "keywords": [
+    "VFX",
+    "PotaToon",
+    "Shader",
+    "CupkekGames"
+  ],
+  "dependencies": {}
+}
