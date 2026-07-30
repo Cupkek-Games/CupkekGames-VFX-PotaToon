@@ -57,6 +57,19 @@ namespace CupkekGames.VFX.PotaToon
         }
 
         /// <summary>
+        /// Refreshes PotaToonCharacter's cached material list. Call after material
+        /// instances are created (e.g. via renderer.materials) so the character —
+        /// and <see cref="ResetPassStates"/> — operate on the instances instead of
+        /// the shared materials cached at its Awake.
+        /// </summary>
+        public void UpdateMaterials()
+        {
+            if (_character == null) return;
+
+            _character.UpdateMaterials();
+        }
+
+        /// <summary>
         /// Re-enables the standard rendering passes on all materials managed by PotaToonCharacter.
         /// Call after material instances are created (e.g. via renderer.materials) to fix black
         /// materials caused by stale pass states inherited from shared materials.
